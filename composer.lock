@@ -155,15 +155,15 @@
         },
         {
             "name": "wpackagist-plugin/advanced-custom-fields",
-            "version": "6.8.12",
+            "version": "6.8.13",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/advanced-custom-fields/",
-                "reference": "tags/6.8.12"
+                "reference": "tags/6.8.13"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/advanced-custom-fields.6.8.12.zip"
+                "url": "https://downloads.wordpress.org/plugin/advanced-custom-fields.6.8.13.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -191,15 +191,15 @@
         },
         {
             "name": "wpackagist-plugin/wordfence",
-            "version": "9.2.0",
+            "version": "9.2.1",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wordfence/",
-                "reference": "tags/9.2.0"
+                "reference": "tags/9.2.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wordfence.9.2.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/wordfence.9.2.1.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -229,15 +229,15 @@
     "packages-dev": [
         {
             "name": "wpackagist-plugin/query-monitor",
-            "version": "4.1.2",
+            "version": "4.2.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/query-monitor/",
-                "reference": "tags/4.1.2"
+                "reference": "tags/4.2.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/query-monitor.4.1.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/query-monitor.4.2.0.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
