@@ -1,3 +1,5 @@
+@use "../../00-settings/breakpoints";
+
 /* ==========================================================================
 MEDIA QUERIES
 Based on https://www.freecodecamp.org/news/the-100-correct-way-to-do-css-breakpoints-88d6a5ba1862/
@@ -14,55 +16,55 @@ Example usage:
 ========================================================================== */
 
 @mixin for-phone-only {
-	@media (max-width: #{$phone-max}) {
+	@media (max-width: #{breakpoints.$phone-max}) {
 		@content;
 	}
 }
 
 @mixin for-tablet-portrait-up {
-	@media (min-width: #{$tablet-portrait-min}) {
+	@media (min-width: #{breakpoints.$tablet-portrait-min}) {
 		@content;
 	}
 }
 
 @mixin for-tablet-landscape-up {
-	@media (min-width: #{$tablet-landscape-min}) {
+	@media (min-width: #{breakpoints.$tablet-landscape-min}) {
 		@content;
 	}
 }
 
 @mixin for-desktop-up {
-	@media (min-width: #{$desktop-min}) {
+	@media (min-width: #{breakpoints.$desktop-min}) {
 		@content;
 	}
 }
 
 @mixin for-big-desktop-up {
-	@media (min-width: #{$big-desktop-min}) {
+	@media (min-width: #{breakpoints.$big-desktop-min}) {
 		@content;
 	}
 }
 
 @mixin up-to-tablet-portrait {
-	@media (max-width: #{$tablet-portrait-max}) {
+	@media (max-width: #{breakpoints.$tablet-portrait-max}) {
 		@content;
 	}
 }
 
 @mixin up-to-tablet-landscape {
-	@media (max-width: #{$tablet-landscape-max}) {
+	@media (max-width: #{breakpoints.$tablet-landscape-max}) {
 		@content;
 	}
 }
 
 @mixin up-to-desktop {
-	@media (max-width: #{$desktop-max}) {
+	@media (max-width: #{breakpoints.$desktop-max}) {
 		@content;
 	}
 }
 
 @mixin up-to-big-desktop {
-	@media (max-width: #{$big-desktop-max}) {
+	@media (max-width: #{breakpoints.$big-desktop-max}) {
 		@content;
 	}
 }

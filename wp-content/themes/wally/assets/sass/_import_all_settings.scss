@@ -2,30 +2,30 @@
 // Settings
 //------------------------------------
 
-@import "00-settings/breakpoints";
-@import "00-settings/colors";
-@import "00-settings/grid";
-@import "00-settings/images";
-@import "00-settings/spacings";
-@import "00-settings/transition";
-@import "00-settings/typography";
+@use "00-settings/breakpoints";
+@use "00-settings/colors";
+@use "00-settings/grid";
+@use "00-settings/images";
+@use "00-settings/spacings";
+@use "00-settings/transition";
+@use "00-settings/typography";
 
 //------------------------------------
 // Functions
 //------------------------------------
 
-@import "01-tools/functions/spacings";
+@use "01-tools/functions/spacings" as spacing-functions;
 
 //------------------------------------
 // Mixins
 //------------------------------------
-@import "01-tools/mixins/breakpoints";
-@import "01-tools/mixins/buttons";
-@import "01-tools/mixins/core-blocks";
-@import "01-tools/mixins/dimensions";
-@import "01-tools/mixins/grid";
-@import "01-tools/mixins/grid_gap_fallback";
-@import "01-tools/mixins/img";
-@import "01-tools/mixins/reset";
-@import "01-tools/mixins/transition";
-@import "01-tools/mixins/typography";
+@use "01-tools/mixins/breakpoints" as breakpoint-mixins;
+@use "01-tools/mixins/buttons";
+@use "01-tools/mixins/core-blocks";
+@use "01-tools/mixins/dimensions";
+@use "01-tools/mixins/grid" as grid-mixins;
+@use "01-tools/mixins/grid_gap_fallback";
+@use "01-tools/mixins/img";
+@use "01-tools/mixins/reset";
+@use "01-tools/mixins/transition" as transition-mixins;
+@use "01-tools/mixins/typography" as typography-mixins;

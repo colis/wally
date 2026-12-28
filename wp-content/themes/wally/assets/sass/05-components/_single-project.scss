@@ -1,3 +1,5 @@
+@use "../01-tools/mixins/breakpoints";
+
 /* ==========================================================================
 SINGLE PROJECT
 ========================================================================== */
@@ -23,7 +25,7 @@ SINGLE PROJECT
 .c-single-post-project__content {
 	margin: var(--spacing-m) 0;
 
-	@include for-tablet-landscape-up {
+	@include breakpoints.for-tablet-landscape-up {
 		margin: var(--spacing-xxl) 0;
 	}
 }

@@ -1,3 +1,5 @@
+@use "sass:string";
+
 /* ==========================================================================
 IMAGES
 ========================================================================== */
@@ -18,7 +20,7 @@ IMAGES
 	@if $url {
 		background-image: url($url);
 	}
-	background-position: unquote($position);
-	background-size: unquote($size);
+	background-position: string.unquote($position);
+	background-size: string.unquote($size);
 	background-repeat: no-repeat;
 }

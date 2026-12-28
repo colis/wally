@@ -1,3 +1,5 @@
+@use "../../../01-tools/mixins/breakpoints";
+
 /* ==========================================================================
 COLUMNS BLOCK
 ========================================================================== */
@@ -8,20 +10,20 @@ COLUMNS BLOCK
 	margin: var(--spacing-l) 0;
 	gap: var(--spacing-l);
 
-	@include for-tablet-portrait-up {
+	@include breakpoints.for-tablet-portrait-up {
 		grid-template-columns: unset;
 		grid-auto-flow: column;
 	}
 
 	&.one-two {
-		@include for-tablet-portrait-up {
+		@include breakpoints.for-tablet-portrait-up {
 			grid-template-columns: 1fr 2fr;
 		}
 
 		.wp-block-cover {
 			min-height: 430px !important;
 
-			@include for-tablet-landscape-up {
+			@include breakpoints.for-tablet-landscape-up {
 				min-height: 60vh !important;
 			}
 		}
@@ -32,7 +34,7 @@ COLUMNS BLOCK
 		.wp-block-column:nth-child(2n) {
 			grid-row: 1;
 
-			@include for-tablet-portrait-up {
+			@include breakpoints.for-tablet-portrait-up {
 				grid-column: 2;
 			}
 		}

@@ -1,3 +1,5 @@
+@use "breakpoints";
+
 /* ==========================================================================
 TYPOGRAPHY
 ========================================================================== */
@@ -12,7 +14,7 @@ TYPOGRAPHY
 	font-size: var(--font-size-body-mobile);
 	line-height: var(--line-height-body-mobile);
 
-	@include for-tablet-landscape-up {
+	@include breakpoints.for-tablet-landscape-up {
 		font-size: var(--font-size-body-desktop);
 		line-height: var(--line-height-body-desktop);
 	}
@@ -24,7 +26,7 @@ TYPOGRAPHY
 	font-size: var(--font-size-h#{$heading-type}-mobile);
 	line-height: var(--line-height-h#{$heading-type}-mobile);
 
-	@include for-tablet-landscape-up {
+	@include breakpoints.for-tablet-landscape-up {
 		font-size: var(--font-size-h#{$heading-type}-desktop);
 		line-height: var(--line-height-h#{$heading-type}-desktop);
 	}

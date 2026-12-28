@@ -15,13 +15,13 @@ jobs:
     - name: Set up Node
       uses: actions/setup-node@v4
       with:
-        node-version: 20
+        node-version: '24.15.0'
 
     - name: Build plugins
       run: composer install --no-dev -o
 
     - name: Build theme dependencies
-      run: npm install --legacy-peer-deps && npm run build
+      run: npm ci && npm run build
       working-directory: wp-content/themes/wally
 
     - name: Sync files

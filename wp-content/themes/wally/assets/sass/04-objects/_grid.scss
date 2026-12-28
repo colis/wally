@@ -1,10 +1,14 @@
+@use "../00-settings/grid";
+@use "../01-tools/mixins/grid" as mixins-grid;
+@use "../01-tools/mixins/grid_gap_fallback";
+
 /* ==========================================================================
 GRID
 ========================================================================== */
 
 .o-grid {
-	@include grid_container();
-	@include grid_gap_fallback($grid-gutter);
+	@include mixins-grid.grid_container();
+	@include grid_gap_fallback.grid_gap_fallback(grid.$grid-gutter);
 
 	display: grid;
 	grid-template-columns: repeat(12, 1fr);

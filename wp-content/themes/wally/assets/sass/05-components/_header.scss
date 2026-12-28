@@ -1,3 +1,6 @@
+@use "../01-tools/mixins/breakpoints";
+@use "../01-tools/mixins/reset";
+
 /* ==========================================================================
 HEADER
 ========================================================================== */
@@ -31,7 +34,7 @@ HEADER
 }
 
 .menu-item {
-	@include reset_list_style;
+	@include reset.reset_list_style;
 }
 
 .c-navigation__menu-wrapper {
@@ -39,7 +42,7 @@ HEADER
 	display: flex;
 	column-gap: var(--spacing-xxl);
 
-	@include for-tablet-landscape-up {
+	@include breakpoints.for-tablet-landscape-up {
 		column-gap: calc( var(--spacing-xxl) * 2 );
 	}
 
@@ -47,7 +50,7 @@ HEADER
 		font-weight: var(--font-weight-primary-semi-bold);
 		text-transform: uppercase;
 
-		@include for-tablet-landscape-up {
+		@include breakpoints.for-tablet-landscape-up {
 			font-size: 20px;
 		}
 	}

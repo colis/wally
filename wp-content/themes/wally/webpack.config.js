@@ -1,14 +1,14 @@
 const path = require('path');
-const MiniCssExtractPlugin = require('mini-css-extract-plugin');
-const FixStyleOnlyEntriesPlugin = require('webpack-fix-style-only-entries');
 const CopyPlugin = require('copy-webpack-plugin');
-const StyleLintPlugin = require('stylelint-webpack-plugin');
 const WebpackBar = require('webpackbar');
 
 const isProduction = 'production' === process.env.NODE_ENV;
 
 module.exports = {
 	mode: process.env.NODE_ENV,
+	experiments: {
+		css: true,
+	},
 	entry: {
 		style: path.resolve(process.cwd(), './assets/sass/style.scss'),
 		'editor-style': path.resolve(
@@ -19,6 +19,8 @@ module.exports = {
 	output: {
 		path: path.resolve(process.cwd(), './dist/'),
 		filename: 'js/[name].js',
+		cssFilename: 'css/[name].css',
+		cssChunkFilename: '[id].css',
 	},
 	stats: {
 		all: false,
@@ -32,11 +34,6 @@ module.exports = {
 		performance: true,
 	},
 	plugins: [
-		new FixStyleOnlyEntriesPlugin(),
-		new MiniCssExtractPlugin({
-			filename: 'css/[name].css',
-			chunkFilename: '[id].css',
-		}),
 		// Copy static assets to the `dist` folder.
 		new CopyPlugin({
 			patterns: [
@@ -47,10 +44,6 @@ module.exports = {
 				},
 			],
 		}),
-		new StyleLintPlugin({
-			context: path.resolve(process.cwd(), './assets/sass/'),
-			files: '**/*.scss',
-		}),
 		new WebpackBar(),
 	],
 	module: {
@@ -58,16 +51,10 @@ module.exports = {
 			{
 				test: /\.scss$/,
 				include: path.resolve(process.cwd(), './assets/sass/'),
+				type: 'css',
+				// CopyWebpackPlugin handles local assets referenced by stylesheets.
+				parser: { url: false },
 				use: [
-					MiniCssExtractPlugin.loader,
-					{
-						loader: 'css-loader',
-						options: {
-							sourceMap: !isProduction,
-							// We copy fonts etc. using CopyWebpackPlugin.
-							url: false,
-						},
-					},
 					{
 						loader: 'sass-loader',
 						options: {

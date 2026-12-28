@@ -3,46 +3,46 @@
 // (e.g. variables, mixins, functions, etc..)
 //------------------------------------
 
-@import "import_all_settings";
+@use "import_all_settings";
 
 /*------------------------------------
 Generic
 ------------------------------------*/
 
-@import "02-generic/body";
-@import "02-generic/box-sizing";
-@import "02-generic/normalize";
+@use "02-generic/body";
+@use "02-generic/box-sizing";
+@use "02-generic/normalize";
 
 /*------------------------------------
 Elements
 - only simple HTML tags can go here
 ------------------------------------*/
 
-@import "03-elements/copy";
-@import "03-elements/headings";
-@import "03-elements/images";
+@use "03-elements/copy";
+@use "03-elements/headings";
+@use "03-elements/images";
 
 /*------------------------------------
 Objects
 - must be prefixed with `o-*`
 ------------------------------------*/
 
-@import "04-objects/container";
-@import "04-objects/content-list";
-@import "04-objects/grid";
-@import "04-objects/site-wrapper";
+@use "04-objects/container";
+@use "04-objects/content-list";
+@use "04-objects/grid";
+@use "04-objects/site-wrapper";
 
 /*------------------------------------
 Components
 - must be prefixed with `c-*`
 ------------------------------------*/
 
-@import "05-components/archive";
-@import "05-components/footer";
-@import "05-components/header";
-@import "05-components/logo";
-@import "05-components/single-page";
-@import "05-components/single-project";
+@use "05-components/archive";
+@use "05-components/footer";
+@use "05-components/header";
+@use "05-components/logo";
+@use "05-components/single-page";
+@use "05-components/single-project";
 
 /*------------------------------------
 Blocks
@@ -55,22 +55,22 @@ WP
 - a specific WordPress component (e.g. block, plugin, etc..)
 ------------------------------------*/
 
-@import "06-wp/blocks/core/columns";
-@import "06-wp/blocks/core/image";
-@import "06-wp/plugins/gravity-forms";
+@use "06-wp/blocks/core/columns";
+@use "06-wp/blocks/core/image";
+@use "06-wp/plugins/gravity-forms";
 
 /*------------------------------------
 Utilities
 - ideally prefixed with `u-*`
 ------------------------------------*/
 
-@import "07-utilities/accessibility";
-@import "07-utilities/colors";
-@import "07-utilities/typography";
+@use "07-utilities/accessibility";
+@use "07-utilities/colors";
+@use "07-utilities/typography";
 
 /*------------------------------------
 Trumps
 ------------------------------------*/
 
-@import "08-trumps/shame";
-@import "08-trumps/temp";
+@use "08-trumps/shame";
+@use "08-trumps/temp";
