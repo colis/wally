@@ -1,3 +1,5 @@
+@use "../../00-settings/grid";
+
 /* ==========================================================================
 GRID
 ========================================================================== */
@@ -6,9 +8,9 @@ GRID
 	position: relative;
 	margin-right: auto;
 	margin-left: auto;
-	max-width: $grid-width-full;
-	padding-left: $grid-gutter;
-	padding-right: $grid-gutter;
+	max-width: grid.$grid-width-full;
+	padding-left: grid.$grid-gutter;
+	padding-right: grid.$grid-gutter;
 	width: 100%;
 }
 

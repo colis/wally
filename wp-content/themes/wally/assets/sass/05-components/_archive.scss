@@ -1,3 +1,5 @@
+@use "../01-tools/mixins/breakpoints";
+
 /* ==========================================================================
 ARCHIVE
 ========================================================================== */
@@ -7,11 +9,11 @@ ARCHIVE
 	gap: var(--spacing-l);
 	grid-template-columns: 1fr;
 
-	@include for-tablet-portrait-up {
+	@include breakpoints.for-tablet-portrait-up {
 		grid-template-columns: repeat(2, 1fr);
 	}
 
-	@include for-tablet-landscape-up {
+	@include breakpoints.for-tablet-landscape-up {
 		grid-template-columns: repeat(3, 1fr);
 	}
 }

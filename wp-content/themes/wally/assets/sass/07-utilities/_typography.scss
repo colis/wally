@@ -1,3 +1,5 @@
+@use "../01-tools/mixins/typography";
+
 /* ==========================================================================
 TYPOGRAPHY UTILITIES
 ========================================================================== */
@@ -5,6 +7,6 @@ TYPOGRAPHY UTILITIES
 @for $i from 1 through 6 {
 
 	.has-heading-#{$i}-font-size {
-		@include font_prop_heading($i);
+		@include typography.font_prop_heading($i);
 	}
 }

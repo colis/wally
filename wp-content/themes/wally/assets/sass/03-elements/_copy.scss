@@ -1,9 +1,11 @@
+@use "../01-tools/mixins/typography";
+
 /* ==========================================================================
 COPY
 ========================================================================== */
 
 strong {
-	@include font_prop_body("bold");
+	@include typography.font_prop_body("bold");
 }
 
 a {

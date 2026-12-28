@@ -1,14 +1,17 @@
+@use "reset";
+@use "transition";
+
 /* ==========================================================================
 BUTTONS
 ========================================================================== */
 
 @mixin button {
-	@include transition(
+	@include transition.transition(
 		background-color,
 		var(--transition-base-easing),
 		var(--short-duration)
 	);
-	@include reset_appearance;
+	@include reset.reset_appearance;
 	border: none;
 	cursor: pointer;
 	display: inline-block;

@@ -1,8 +1,10 @@
+@use "../00-settings/colors";
+
 /* ==========================================================================
 COLORS UTILITIES
 ========================================================================== */
 
-@each $colorName, $colorHex in $colors {
+@each $colorName, $colorHex in colors.$colors {
 
 	.has-background {
 

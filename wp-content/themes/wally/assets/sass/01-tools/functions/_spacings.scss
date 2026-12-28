@@ -1,3 +1,5 @@
+@use "../../00-settings/spacings";
+
 /* ==========================================================================
 SPACING FUNCTIONS
 ========================================================================== */
@@ -15,5 +17,5 @@ SPACING FUNCTIONS
  * to achieve doesn't exist in the styleguide. (see settings/spacings.scss)
  */
 @function spacing( $ratio ) {
-	@return $global-baseline * $ratio;
+	@return spacings.$global-baseline * $ratio;
 }

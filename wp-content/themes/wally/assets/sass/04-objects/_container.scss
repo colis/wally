@@ -1,9 +1,11 @@
+@use "../01-tools/mixins/grid";
+
 /* ==========================================================================
 CONTAINER
 ========================================================================== */
 
 .o-container {
-	@include grid_container();
+	@include grid.grid_container();
 	padding-top: var(--spacing-m);
 	padding-bottom: var(--spacing-m);
 }
